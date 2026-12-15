@@ -10,6 +10,7 @@ No fluff, no recycled LeetCode lists. This is what actually gets evaluated, and 
 - **[System Design Prep Checklist](system-design-checklist.md)** — how to structure a 45-minute design interview, what interviewers score, and the mistakes that sink strong engineers.
 - **[Coding Interview Prep](coding-interview-prep.md)** — a practical prep plan and how to communicate while you code.
 - **[The Recruiter's Perspective](recruiters-perspective.md)** — how recruiters and hiring managers actually screen, what makes a resume get a call, and questions worth asking in your interviews.
+- **[Part 2: STAR Story Bank and System Design Worked Examples](part-2-story-bank-and-system-design.md)** - a seven story bank matrix with 30, 60, and 120 second versions, plus full rate limiter and AI RAG search designs with real numbers, tradeoffs, and failure modes.
 
 ## Looking for your next role?
 
