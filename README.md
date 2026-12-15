@@ -12,6 +12,10 @@ No fluff, no recycled LeetCode lists. This is what actually gets evaluated, and 
 - **[The Recruiter's Perspective](recruiters-perspective.md)** — how recruiters and hiring managers actually screen, what makes a resume get a call, and questions worth asking in your interviews.
 - **[Part 2: STAR Story Bank and System Design Worked Examples](part-2-story-bank-and-system-design.md)** - a seven story bank matrix with 30, 60, and 120 second versions, plus full rate limiter and AI RAG search designs with real numbers, tradeoffs, and failure modes.
 
+## Build case studies
+- [Search Desk](case-study-search-desk.md) — how I built an evidence-first sourcing tool with human approval gates
+- [Engineering Interview Prep Toolkit](case-study-interview-toolkit.md) — why this toolkit exists and how it was launched
+
 ## Looking for your next role?
 
 I recruit for engineering roles at startups and growth-stage companies, mostly founding and senior-level positions in AI, infrastructure, and product engineering.
@@ -24,7 +28,7 @@ Every conversation is confidential. I will never submit you anywhere without you
 
 ## About
 
-I'm Michelle Heck, founder of Mar Azul Talent Partners. I've hired engineering leaders and built their teams at companies like Databricks and Ada, and now I help startups hire founding and senior engineers.
+I'm Michelle Heck, founder of Mar Azul Talent Partners. I've hired engineering leaders and built the teams at companies like Databricks and Ada, and now I help startups hire founding and senior engineers.
 
 - LinkedIn: https://www.linkedin.com/in/michelleheck
 - Open roles: https://marazulholdings.com/talent/jobs
